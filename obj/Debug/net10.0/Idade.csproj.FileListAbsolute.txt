@@ -1,0 +1,14 @@
+C:\Users\kaue6\OneDrive\Documentos\Idade\bin\Debug\net10.0\Idade.exe
+C:\Users\kaue6\OneDrive\Documentos\Idade\bin\Debug\net10.0\Idade.deps.json
+C:\Users\kaue6\OneDrive\Documentos\Idade\bin\Debug\net10.0\Idade.runtimeconfig.json
+C:\Users\kaue6\OneDrive\Documentos\Idade\bin\Debug\net10.0\Idade.dll
+C:\Users\kaue6\OneDrive\Documentos\Idade\bin\Debug\net10.0\Idade.pdb
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.AssemblyInfoInputs.cache
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.AssemblyInfo.cs
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.csproj.CoreCompileInputs.cache
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.dll
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\refint\Idade.dll
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.pdb
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\Idade.genruntimeconfig.cache
+C:\Users\kaue6\OneDrive\Documentos\Idade\obj\Debug\net10.0\ref\Idade.dll
